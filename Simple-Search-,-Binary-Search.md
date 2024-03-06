@@ -13,3 +13,4 @@ Simple Search memerlukan lebih banyak perbandingan dan dapat diterapkan pada dat
 
 
 
+
