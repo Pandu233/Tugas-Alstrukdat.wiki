@@ -10,8 +10,5 @@ Dalam Big O Notation, kinerja algoritma dijabarkan dengan memperkirakan jumlah e
 Notasi ini direpresentasikan sebagai O(f(n)), dimana 'f(n)' adalah fungsi yang menunjukkan jumlah operasi algoritma seiring dengan ukuran inputnya (n). Contohnya, O(1) untuk konstan, O(log n) untuk logaritmik, O(n) untuk linear, dan sebagainya.
 Dengan Big O Notation, kita dapat membandingkan dan mengevaluasi algoritma secara relatif, membuat keputusan lebih baik dalam perancangan dan optimalisasi program komputer.
 
-
-
-
-
+seperti yang dipaparkan pada terkait video bob, bahwasannya simple search akan lebih dari pada big O search 
 
